@@ -5,13 +5,15 @@
 The negative answer to Gahramanov and Mammadov’s odd-resonance question after equation (29) in §5.3 of arXiv:2611.17457v1 follows from earlier theorems of Bavula, Daigle, and Blanc, Bot and Poloni. We give a direct, self-contained proof using real fibers of the Poisson centers. We also rule out a Poisson isomorphism of the full algebras preserving the nonnegative sector-energy domain in every parity. On the strictly positive domain, canonical symplectic leaves have infinite area and alternative leaves have finite area, ruling out a smooth Poisson diffeomorphism.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24667400](https://doi.org/10.5281/zenodo.24667400)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24667399](https://doi.org/10.5281/zenodo.24667399)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [gahramanov-mammadov-2026-pais-odd-poisson](https://mathesis-omega-research.apps.chrono-ai.fun/papers/gahramanov-mammadov-2026-pais-odd-poisson?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). The Pais–Uhlenbeck Poisson brackets: the odd-resonance question and a leaf-area obstruction. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/gahramanov-mammadov-2026-pais-odd-poisson?version=3
+Haobo Ma, Wenlin Zhang (2026). The Pais–Uhlenbeck Poisson brackets: the odd-resonance question and a leaf-area obstruction. Mathesis, version 3. https://doi.org/10.5281/zenodo.24667400
 
 ## Statement progress
 
