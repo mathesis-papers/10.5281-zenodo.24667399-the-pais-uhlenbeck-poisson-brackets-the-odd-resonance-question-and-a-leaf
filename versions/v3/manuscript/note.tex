@@ -1,0 +1,137 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={The Pais--Uhlenbeck Poisson brackets: the odd-resonance question and a leaf-area obstruction},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Real Poisson coordinate algebras and symplectic leaf areas; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{The Pais--Uhlenbeck Poisson brackets:\\the odd-resonance question and a leaf-area obstruction}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{29 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\setlength{\emergencystretch}{2em}
+The negative answer to Gahramanov and Mammadov's odd-resonance question after equation~(29) in \S5.3 of arXiv:2611.17457v1 follows from earlier theorems of Bavula, Daigle, and Blanc, Bot and Poloni. We give a direct, self-contained proof using real fibers of the Poisson centers. We also rule out a Poisson isomorphism of the full algebras preserving the nonnegative sector-energy domain in every parity. On the strictly positive domain, canonical symplectic leaves have infinite area and alternative leaves have finite area, ruling out a smooth Poisson diffeomorphism.
+\end{abstract}
+
+\section{The two coordinate algebras}
+
+Gahramanov and Mammadov \cite[\S5.3, p.~5, after (29)]{gm} distinguish the two brackets on their fixed generators. Their diagonal substitutions give an isomorphism when an exponent is even, but for two odd exponents they ask whether a nonlinear change of generators can do the same. In particular, the question includes the $3\!:\!1$ resonance discussed in \S6 and again in \S7. We allow all positive integers $n,m$ and all real $\Omega\ne 0$. The paper's resonance parameters have $m>n$, $\gcd(m,n)=1$ and $\Omega>0$.
+
+For odd exponents the answer is no: Bavula's center theorem, Daigle's isomorphism criterion for nonzero canonical levels, and Blanc, Bot and Poloni's classification at level zero together already imply it. We give a direct, self-contained proof. Corollary~\ref{cor:physical} and Theorem~\ref{thm:area} extend the comparison to the physical domains in all parities.
+
+Write $(u,v,x,y)=(H_1,H_2,X,Y)$ and put $F=u^nv^m$. The real coordinate algebra of \cite[(16), (21)]{gm} is
+\[
+ A=\mathbb R[u,v,x,y]/(x^2+y^2-F).
+\]
+For $s=+1$ (canonical) or $s=-1$ (alternative), the brackets of \cite[(23), (26), (27)]{gm} are
+\begin{equation}\label{eq:table}
+\begin{array}{lll}
+\{u,v\}_s=0, & \{u,x\}_s=\Omega y, & \{u,y\}_s=-\Omega x,\\
+\{v,x\}_s=s\Omega y, & \{v,y\}_s=-s\Omega x, &
+\{x,y\}_s=-\dfrac{\Omega}{2}(F_u+sF_v).
+\end{array}
+\end{equation}
+The skew biderivation on the polynomial ring defined by this table annihilates the relation in each argument: its brackets with $u,v$ vanish by cancellation, and $\{x,F\}_s=-\Omega y(F_u+sF_v)=\{x,x^2+y^2\}_s$, with the analogous equality $\{y,F\}_s=\Omega x(F_u+sF_v)=\{y,x^2+y^2\}_s$. For Jacobi, a triple $(u,v,z)$ with $z=x$ or $y$ has two canceling terms, since the two rotations commute. In $(w,x,y)$ with $w=u$ or $v$, $\{w,\{x,y\}_s\}_s=0$ and the other two terms bracket a generator with a multiple of itself. The Jacobiator is an alternating triderivation, so these four triples suffice before and after passage to $A$.
+
+\begin{theorem}\label{thm:main}
+For $n,m\geq 1$ and $\Omega\in\mathbb R\setminus\{0\}$, the two brackets in \eqref{eq:table} on $A$ are isomorphic as real Poisson algebras if and only if at least one of $n,m$ is even.
+\end{theorem}
+
+\newpage
+\begin{lemma}\label{lem:center}
+The Poisson center of the canonical bracket is $\mathbb R[u-v]$.
+\end{lemma}
+
+\begin{proof}
+Put $c=u-v$. By \eqref{eq:table}, $c$ is central for $s=1$. Over $\mathbb R[c,v,x]$ the relation is monic quadratic in $y$, so every element of $A$ has a unique form $P+Qy$ with $P,Q\in\mathbb R[c,v,x]$ and $y^2=(c+v)^nv^m-x^2$. The derivation $\Omega^{-1}\{u,-\}_{+1}$ annihilates $c,v$ and takes $x$ to $y$ and $y$ to $-x$. If $P+Qy$ is central, the two normal-form coefficients of its derivative give
+\[
+ P_x=0,\qquad \big((c+v)^n v^m-x^2\big)Q_x-xQ=0.
+\]
+If $Q$ has degree $d$ in $x$ and leading coefficient $a\ne0$, the second left-hand side has coefficient $-(d+1)a$ at $x^{d+1}$, including when $d=0$. Hence $Q=0$ and $P\in\mathbb R[c,v]$. Now $\{x,P\}_{+1}=-\Omega P_v y$. Uniqueness of the normal form gives $P_v=0$, so $P\in\mathbb R[c]$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+A real character is a unital real algebra map from $A$ to $\mathbb R$, equivalently evaluation at a real point of $x^2+y^2=F$. Each real fiber $c=t$ has at least two distinct characters: for $t\ne0$, take $(t,0,0,0)$ and $(0,-t,0,0)$; for $t=0$, take $(0,0,0,0)$ and $(1,1,1,0)$. Thus every nonempty real zero fiber of a canonical central element contains at least two characters by Lemma~\ref{lem:center}.
+
+For $s=-1$, the sum $h=u+v$ is central by \eqref{eq:table}. If both exponents are odd, $h=0$ gives $v=-u$ and $x^2+y^2=-u^{n+m}$. Since $n+m$ is even, this forces $u=v=x=y=0$. A real Poisson isomorphism from the alternative algebra to the canonical one would send $h$ to a canonical central element. Precomposition with the isomorphism gives a bijection of the two character sets matching their respective zero fibers, which contradicts the singleton alternative fiber.
+
+For the converse, use Gahramanov and Mammadov's substitutions \cite[(28), (29)]{gm}. Choose signs $a,b\in\{1,-1\}$ with $b=-a$ and $a^n b^m=1$: use $(1,-1)$ for $m$ even or $(-1,1)$ for $n$ even. In the canonical algebra put $(u',v',x',y')=(au,bv,x,ay)$. This involution preserves the relation. The brackets involving $u'$ or $v'$ have the alternative signs by $b=-a$. Also $F_u(u',v')=aF_u(u,v)$ and $F_v(u',v')=bF_v(u,v)$, by differentiating $F(au,bv)=F(u,v)$. Consequently $\{x',y'\}_{+1}=-\Omega(F_u(u',v')-F_v(u',v'))/2$. The table and the biderivation laws give an isomorphism from the alternative to the canonical algebra on all elements.
+\end{proof}
+
+\paragraph{Relation to earlier results.}
+Bavula's generalized Weyl Poisson algebra center formula \cite[Corollary 3.2(1)]{bavula} gives $\mathbb R[u-sv]$ for either bracket. Set $z_\pm=x\pm iy$ and $\delta=-i\Omega(\partial_u+s\partial_v)$ on $\mathbb C[u,v]$. Then $z_+z_-=F$, $\{z_\pm,d\}_s=\mp\delta(d)z_\pm$ for $d\in\mathbb C[u,v]$, and $\{z_-,z_+\}_s=\delta(F)\ne0$. The complex center is therefore $\ker\delta=\mathbb C[u-sv]$, whose real part gives the stated center.
+
+An isomorphism of these polynomial centers would match $u+v=0$ with $u-v=t$ for some real $t$. After complexification their defining polynomials in $z_+z_-=p(v)$ are $-v^{n+m}$ and $(v+t)^nv^m$ in odd parity. For $t\ne0$ they have different numbers of distinct roots, so Daigle's criterion \cite[Lemma 2.10]{daigle}, also stated in \cite[Theorem 3.2]{bbp}, excludes an isomorphism. At $t=0$, Blanc, Bot and Poloni \cite[Propositions 3.20 and 3.21(1)(ii)]{bbp} distinguish the two real forms. The real-character argument above excludes every canonical fiber at once.
+
+\section{The physical sector-energy domain}
+
+\begin{corollary}\label{cor:physical}
+For $n,m\ge1$ and $\Omega\ne0$, no real Poisson isomorphism between the two brackets on $A$ induces a bijection of the domain $S=\{(u,v,x,y):u,v\ge0,\ x^2+y^2=u^nv^m\}$ onto itself.
+\end{corollary}
+
+\begin{proof}
+On $S$, $h=u+v$ vanishes only at the origin regardless of parity. Every real fiber $c=t$ meets $S$ in at least two points: take $r=1+\max(0,-t)$ and $r=2+\max(0,-t)$ and evaluate at
+\[
+ (u,v,x,y)=(t+r,r,\sqrt{(t+r)^n r^m},0).
+\]
+By Lemma~\ref{lem:center}, the zero fiber on $S$ of any canonical central element, if nonempty, contains two such points. An isomorphism inducing a bijection of $S$ would match this zero fiber to that of $h$ on $S$, which is impossible.
+\end{proof}
+
+The positive and negative oscillator reductions have compact and noncompact Casimir levels, respectively \cite[\S0.4.1, (0.18), (0.20)]{efs}; Gahramanov and Mammadov identify this distinction on $S$ \cite[\S5.3, after (30)]{gm}. The corresponding bounded and unbounded open leaves occur in Holm and Vizman's Poisson models \cite[\S\S5, 9]{hv}. After removing the axes, both kinds of leaves are open cylinders. Their symplectic areas distinguish them intrinsically.
+
+\begin{theorem}\label{thm:area}
+On $S^\circ=\{(u,v,x,y)\in S:u,v>0\}$, for every $n,m\ge1$ and $\Omega\ne0$, each canonical symplectic leaf has infinite area. Each alternative leaf at $h=u+v>0$ has area $2\pi h/|\Omega|$. In particular, there is no smooth Poisson diffeomorphism between the two brackets on $S^\circ$.
+\end{theorem}
+
+\begin{proof}
+On $S^\circ$, write $x+iy=(u^nv^m)^{1/2}e^{i\theta}$, where $\theta$ takes values in $\mathbb R/2\pi\mathbb Z$. This parametrizes $S^\circ$ by $(u,v,\theta)$. Use $k=u-sv$ as the Casimir and $u,\theta$ as the other coordinates. For any local angle lift,
+\[
+ \{u,\theta\}_s=\frac{x\{u,y\}_s-y\{u,x\}_s}{x^2+y^2}=-\Omega.
+\]
+Thus the bracket is tangent to the $k$-levels and has rank two there; the connected levels are precisely the symplectic leaves. The absolute symplectic density on each is $|\Omega|^{-1}|du\,d\theta|$. For $s=+1$ the leaf $k=t$ has $u\in(\max(0,t),\infty)$, because $v=u-t$. For $s=-1$ the leaf $k=h$ has $u\in(0,h)$, because $v=h-u$. Integrating the density gives the stated areas. A Poisson diffeomorphism maps each leaf symplectomorphically onto a leaf, preserving its area.
+\end{proof}
+
+\paragraph{Verification.}
+In the \href{https://github.com/the-omega-institute/trureturing/blob/6c021d852e0e14e31b0b4e926b8c5f12bc9687c1/D5/S3/Geometry/Poisson/PaisPoissonNonisomorphism.lean\#L385}{pinned Lean file}, \texttt{result} proves the odd-exponent direction of Theorem~\ref{thm:main} for the full real quotient brackets. The center equalities, even direction, and physical-domain results are given by the written arguments.
+
+\begin{thebibliography}{9}
+\bibitem{gm} Ilmar Gahramanov and Gulmammad Mammadov,
+\emph{Polynomial integrals and Poisson structures of the Pais--Uhlenbeck oscillator},
+arXiv:2611.17457v1 (2026). \url{https://arxiv.org/abs/2611.17457v1}.
+\bibitem{efs} Konstantinos Efstathiou,
+\emph{M\'etamorphoses de syst\`emes hamiltoniens avec sym\'etries}, PhD thesis,
+Universit\'e du Littoral C\^ote d'Opale (2004), \S0.4.1.
+\url{https://www.efstathiou.gr/publication/2004-efs-thesis/}.
+\bibitem{hv} Darryl D. Holm and Cornelia Vizman,
+\emph{Dual pairs in resonances}, J. Geom. Mech. \textbf{4} (2012), 297--311.
+\url{https://doi.org/10.3934/jgm.2012.4.297}.
+\bibitem{bavula} V. V. Bavula, \emph{The generalized Weyl Poisson algebras and their Poisson simplicity criterion}, arXiv:1902.00695v1 (2019).
+\url{https://arxiv.org/abs/1902.00695v1}.
+\bibitem{daigle} Daniel Daigle, \emph{Locally nilpotent derivations and Danielewski surfaces}, Osaka J. Math. \textbf{41} (2004), 37--80.
+\url{https://doi.org/10.18910/7758}.
+\bibitem{bbp} J\'er\'emy Blanc, Anna Bot and Pierre-Marie Poloni,
+\emph{Real forms of some Gizatullin surfaces and Koras--Russell threefolds}, arXiv:2108.12389v1 (2021).
+\url{https://arxiv.org/abs/2108.12389v1}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

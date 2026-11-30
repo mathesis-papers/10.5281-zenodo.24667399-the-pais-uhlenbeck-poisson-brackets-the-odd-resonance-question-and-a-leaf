@@ -1,9 +1,27 @@
-# Mathesis paper template
+# The Pais–Uhlenbeck Poisson brackets: the odd-resonance question and a leaf-area obstruction
 
-One repository for one exact Mathesis paper version. This template has no selected paper and no example books.
+**Authors:** Haobo Ma, Wenlin Zhang
 
-Authors can start from the [Mathesis LaTeX manuscript template](docs/layer-mathesis/MANUSCRIPT.md) for papers and short notes. Our own short notes use it as their default reference; sections and length follow the mathematical argument.
+The negative answer to Gahramanov and Mammadov’s odd-resonance question after equation (29) in §5.3 of arXiv:2611.17457v1 follows from earlier theorems of Bavula, Daigle, and Blanc, Bot and Poloni. We give a direct, self-contained proof using real fibers of the Poisson centers. We also rule out a Poisson isomorphism of the full algebras preserving the nonnegative sector-energy domain in every parity. On the strictly positive domain, canonical symplectic leaves have infinite area and alternative leaves have finite area, ruling out a smooth Poisson diffeomorphism.
 
-The upstream books template supplies the machinery; the Mathesis layer supplies the publisher adapter and the [enforced four-zone layout](docs/layer-mathesis/LAYOUT.md).
+- PDF: [frozen public file](paper.pdf)
+- License: CC-BY-4.0
+- Version: 3
+- Mathesis record: [gahramanov-mammadov-2026-pais-odd-poisson](https://mathesis-omega-research.apps.chrono-ai.fun/papers/gahramanov-mammadov-2026-pais-odd-poisson?version=3)
 
-Use [the publisher pipeline](docs/layer-mathesis/PIPELINE.md) to import a public projection with `bash docs/layer-mathesis/mathesis fill`. It creates the paper record, one bilingual content skeleton and a generated paper README. Upgrade with `tbook template update`; keep preparation run records outside the repository.
+## How to cite
+
+Haobo Ma, Wenlin Zhang (2026). The Pais–Uhlenbeck Poisson brackets: the odd-resonance question and a leaf-area obstruction. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/gahramanov-mammadov-2026-pais-odd-poisson?version=3
+
+## Statement progress
+
+| Statement | Formalization status | Source | Verification basis |
+|---|---|---|---|
+| Theorem (s1) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/6c021d852e0e14e31b0b4e926b8c5f12bc9687c1/D5/S3/Geometry/Poisson/PaisPoissonNonisomorphism.lean#L385) | No public receipt |
+| Lemma (s2) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/6c021d852e0e14e31b0b4e926b8c5f12bc9687c1/D5/S3/Geometry/Poisson/PaisPoissonNonisomorphism.lean#L385) | No public receipt |
+| Corollary (s3) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/6c021d852e0e14e31b0b4e926b8c5f12bc9687c1/D5/S3/Geometry/Poisson/PaisPoissonNonisomorphism.lean#L385) | No public receipt |
+| Theorem (s4) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/6c021d852e0e14e31b0b4e926b8c5f12bc9687c1/D5/S3/Geometry/Poisson/PaisPoissonNonisomorphism.lean#L385) | No public receipt |
+
+## Contributions
+
+Original authors are listed above. Formalization contributors and attribution are retained in `formalization/nodes.json`; repository pull requests do not confer verification or credit. Submit formalization attempts through the Mathesis attempt path described in [CONTRIBUTING.md](CONTRIBUTING.md).

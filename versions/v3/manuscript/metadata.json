@@ -1,0 +1,15 @@
+{
+  "id": "gahramanov-mammadov-2026-pais-odd-poisson",
+  "revision": 3,
+  "problem_ids": ["gahramanov-mammadov-2026-pais-odd-poisson"],
+  "topic": "Real Poisson isomorphism and symplectic leaf area in Pais–Uhlenbeck resonances",
+  "title": "The Pais–Uhlenbeck Poisson brackets: the odd-resonance question and a leaf-area obstruction",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "The negative answer to Gahramanov and Mammadov’s odd-resonance question after equation (29) in §5.3 of arXiv:2611.17457v1 follows from earlier theorems of Bavula, Daigle, and Blanc, Bot and Poloni. We give a direct, self-contained proof using real fibers of the Poisson centers. We also rule out a Poisson isomorphism of the full algebras preserving the nonnegative sector-energy domain in every parity. On the strictly positive domain, canonical symplectic leaves have infinite area and alternative leaves have finite area, ruling out a smooth Poisson diffeomorphism.",
+  "summary": "For positive integer exponents and a nonzero real frequency parameter Ω, the full coordinate algebras are isomorphic exactly when at least one exponent is even. On the strictly positive domain, each canonical leaf has infinite symplectic area and each alternative leaf at H1+H2=h has area 2πh/|Ω|. The linked Lean declaration proves the odd-exponent obstruction on the full algebras. The center equality, even substitutions, obstruction on the nonnegative domain and area formula have written proofs.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/6c021d852e0e14e31b0b4e926b8c5f12bc9687c1/D5/S3/Geometry/Poisson/PaisPoissonNonisomorphism.lean#L385"
+}
